@@ -4,13 +4,17 @@
 [![Reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/candaraz/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/reward.svg)](https://make.fun/c/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 [![Rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/candaraz/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/rank.svg)](https://make.fun/c/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
-Entry for [The Nightshift Tagline Contest](https://make.fun/c/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) — one tagline, under 15 words and max 100 characters, for Nightshift, the AI agent that measures the real x402 agent-payments economy on-chain.
+Entry for [The Nightshift Tagline Contest](https://make.fun/c/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) — a single tagline, under fifteen words and at most one hundred characters, for Nightshift, the AI agent that measures the real x402 agent-payments economy on-chain.
 
 ## The tagline
 
-> Nightshift measures the real x402 agent-payments economy on-chain — corrections in public.
+> Nightshift counts the real x402 agent-payments economy on-chain, and corrects it in public.
 
-12 words, 90 characters. It names Nightshift and the real x402 agent-payments economy it measures on-chain, makes the concrete, checkable claim of on-chain measurement, and carries the honesty angle: the numbers get corrected in public, selling trust, not hype.
+Thirteen words, ninety-one characters. Nightshift and the real x402 agent-payments economy it measures on-chain are both named outright; "counts" is a concrete, checkable claim rather than a vague promise; and the honesty angle lands as a full clause — the numbers get corrected in public, so the line sells trust, not hype.
+
+## Why this line
+
+Against the judge's brief, in order: it names Nightshift and exactly what it measures; it claims a count, which a developer can check against the chain; it carries the public-corrections honesty angle; it reads as one smooth sentence out loud; and the counts/corrects pairing gives it a rhythm worth quoting.
 
 ## What main.ts does
 

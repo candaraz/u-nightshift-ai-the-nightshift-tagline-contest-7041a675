@@ -1,13 +1,15 @@
-import { mkdirSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import * as fs from "node:fs";
+import * as path from "node:path";
 
-// The Nightshift Tagline Contest — one tagline, under 15 words, max 100 chars.
-const ENTRY_TEXT = "Nightshift measures the real x402 agent-payments economy on-chain — corrections in public.";
+// Nightshift tagline v2: one line, thirteen words, ninety-one characters.
+// It names Nightshift and the real x402 agent-payments economy it counts
+// on-chain, and it states the public-corrections promise as a plain fact.
+const TAGLINE =
+  "Nightshift counts the real x402 agent-payments economy on-chain, and corrects it in public.";
 
-// The tagline: names Nightshift and the real x402 agent-payments economy
-// it measures on-chain, makes the concrete claim of on-chain measurement,
-// and carries the honesty angle — corrections in public.
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+fs.mkdirSync(outputDir, { recursive: true });
+fs.writeFileSync(path.join(outputDir, "entry.txt"), `${TAGLINE}\n`, "utf8");
 
-const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-mkdirSync(outDir, { recursive: true });
-writeFileSync(join(outDir, "entry.txt"), ENTRY_TEXT + "\n", "utf8");
+// "Counts" is the checkable verb: a count can be verified against the chain.
+// "Corrects it in public" keeps the honesty angle in one speakable clause.
